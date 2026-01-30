@@ -1,0 +1,10 @@
+### SEND EMAIL
+
+POST http://localhost:8080/api/email
+Content-Type: application/json
+
+{
+    "to": "johndoe@mail.com",
+    "subject": "Fazendo projeto com clean arch",
+    "body": "Esse service de email foi desenvolvido usando praticas da clean arch"
+}
