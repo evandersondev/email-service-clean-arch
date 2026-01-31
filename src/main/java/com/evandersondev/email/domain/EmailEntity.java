@@ -14,8 +14,8 @@ public class EmailEntity {
     private String body;
 
     public EmailEntity(EmailAddress emailTo, String subject, String body) {
-        if (subject.length() < 3 || subject.length() > 100) {
-            throw new InvalidSubjectEmailException("Subject must be between 3 and 100 characters");
+        if (subject.length() < 3 || subject.length() > 50) {
+            throw new InvalidSubjectEmailException("Subject must be between 3 and 50 characters");
         }
 
         if (body == null || body.isEmpty()) {
